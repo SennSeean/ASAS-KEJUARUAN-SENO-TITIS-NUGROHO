@@ -51,10 +51,19 @@ Rancangan UI (User Interface) merupakan desain tampilan aplikasi Perpustakaan Mi
 
 Rancangan terdiri dari lima tampilan:
 1. **Dashboard:** Menampilkan ringkasan jumlah buku.
+![Contoh](UIMockupA.png)
+
 2. **Daftar Buku:** Menampilkan data dan status buku.
+![Contoh](UIMockupB.png)
+
 3. **Tambah Buku:** Form untuk memasukkan data buku.
+![Contoh](UIMockupC.png)
+
 4. **Ubah Buku:** Form untuk mengubah judul dan penulis.
+![Contoh](UIMockupD.png)
+
 5. **Hapus Buku:** Tampilan untuk menghapus data buku.
+![Contoh](UIMockupE.png)
 
 **Link Rancangan UI Figma:**
 Link Mockup:
