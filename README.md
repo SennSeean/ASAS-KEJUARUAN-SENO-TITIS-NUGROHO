@@ -57,8 +57,9 @@ Rancangan terdiri dari lima tampilan:
 5. **Hapus Buku:** Tampilan untuk menghapus data buku.
 
 **Link Rancangan UI Figma:**
+Link Mockup:
 
-https://www.figma.com/design/fFnvdMdAbCHDesoIFEJQwa
+https://www.figma.com/proto/fFnvdMdAbCHDesoIFEJQwa/Perpustakaan-Mini-%E2%80%94-UI-Mockup?node-id=1-2&p=f&t=kBK9mSSOffEafhav-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1
 
 ## Cara Menggunakan Aplikasi
 
