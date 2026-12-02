@@ -27,7 +27,7 @@ Fitur yang terdapat dalam diagram:
 
 **Gambar Use Case Diagram:**
 
-![Use Case Diagram](use_case.png)
+![Contoh](use_case.png)
 
 ## Flowchart
 Flowchart menggambarkan alur kerja aplikasi mulai dari menampilkan menu, memilih fitur, menjalankan proses, hingga keluar dari program.
@@ -70,11 +70,13 @@ https://www.figma.com/proto/fFnvdMdAbCHDesoIFEJQwa/Perpustakaan-Mini-%E2%80%94-U
 - Masukkan nama penulis.
 - Sistem menyimpan buku dengan status **Tersedia**.
 - Kode buku tidak boleh sama dengan kode buku lain.
+![Contoh](OutPut1.png)
 
 ### 2. Menampilkan Daftar Buku
 - Pilih menu Tampilkan Buku.
 - Sistem menampilkan seluruh data buku.
 - Data yang ditampilkan meliputi kode, judul, penulis, dan status.
+![Contoh](OutPut2.png)
 
 ### 3. Mengubah Data Buku
 - Pilih menu Ubah Buku.
@@ -82,12 +84,14 @@ https://www.figma.com/proto/fFnvdMdAbCHDesoIFEJQwa/Perpustakaan-Mini-%E2%80%94-U
 - Masukkan judul dan penulis yang baru.
 - Sistem menyimpan perubahan data.
 - Status buku tidak dapat diubah secara langsung.
+![Contoh](OutPut3.png)
 
 ### 4. Menghapus Buku
 - Pilih menu Hapus Buku.
 - Masukkan kode buku yang ingin dihapus.
 - Sistem memeriksa status buku.
 - Buku hanya dapat dihapus jika statusnya **Tersedia**.
+![Contoh](OutPut4.png)
 
 ### 5. Meminjam Buku
 - Pilih menu Pinjam Buku.
@@ -95,17 +99,20 @@ https://www.figma.com/proto/fFnvdMdAbCHDesoIFEJQwa/Perpustakaan-Mini-%E2%80%94-U
 - Sistem memeriksa status buku.
 - Jika tersedia, status berubah menjadi **Dipinjam**.
 - Buku yang sedang dipinjam tidak dapat dipinjam kembali.
+![Contoh](OutPut5.png)
 
 ### 6. Mengembalikan Buku
 - Pilih menu Kembalikan Buku.
 - Masukkan kode buku.
 - Sistem memeriksa status buku.
 - Jika sedang dipinjam, status berubah menjadi **Tersedia**.
+![Contoh](OutPut6.png)
 
 ### 7. Keluar dari Aplikasi
 - Pilih menu Keluar.
 - Sistem menampilkan pesan penutup.
 - Program berhenti dijalankan.
+![Contoh](OutPut7.png)
 
 ## Aturan Status Buku
 
