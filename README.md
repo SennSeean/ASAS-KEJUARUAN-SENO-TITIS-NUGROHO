@@ -27,7 +27,7 @@ Fitur yang terdapat dalam diagram:
 
 **Gambar Use Case Diagram:**
 
-![Use Case Diagram](use_case_perpustakaan_mini.png)
+![Use Case Diagram](Screenshot 2026-12-02 094414.png)
 
 ## Flowchart
 Flowchart menggambarkan alur kerja aplikasi mulai dari menampilkan menu, memilih fitur, menjalankan proses, hingga keluar dari program.
